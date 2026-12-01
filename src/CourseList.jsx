@@ -12,7 +12,7 @@ function CourseList({ courses, onAddCourse }) {
       <h2>Available OU CSE Courses</h2>
       <ul>
         {courses.map((course) => (
-          <li>
+          <li key={course.id}>
             <span>
               <strong>{course.code}</strong> — {course.title} ({course.credits}{" "}
               cr)
